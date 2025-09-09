@@ -1,0 +1,15 @@
+# Node.js
+node_modules/
+dist/
+out/
+*.log
+.env
+
+# WebStorm
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
